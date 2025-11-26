@@ -1,0 +1,14 @@
+c:\MyPythonProjects\MyApp\MyNewApp\bin\Debug\net10.0\MyNewApp.exe
+C:\MyPythonProjects\MyApp\MyNewApp\bin\Debug\net10.0\MyNewApp.deps.json
+C:\MyPythonProjects\MyApp\MyNewApp\bin\Debug\net10.0\MyNewApp.runtimeconfig.json
+c:\MyPythonProjects\MyApp\MyNewApp\bin\Debug\net10.0\MyNewApp.dll
+c:\MyPythonProjects\MyApp\MyNewApp\bin\Debug\net10.0\MyNewApp.pdb
+c:\MyPythonProjects\MyApp\MyNewApp\obj\Debug\net10.0\MyNewApp.GeneratedMSBuildEditorConfig.editorconfig
+c:\MyPythonProjects\MyApp\MyNewApp\obj\Debug\net10.0\MyNewApp.AssemblyInfoInputs.cache
+c:\MyPythonProjects\MyApp\MyNewApp\obj\Debug\net10.0\MyNewApp.AssemblyInfo.cs
+c:\MyPythonProjects\MyApp\MyNewApp\obj\Debug\net10.0\MyNewApp.csproj.CoreCompileInputs.cache
+c:\MyPythonProjects\MyApp\MyNewApp\obj\Debug\net10.0\MyNewApp.dll
+c:\MyPythonProjects\MyApp\MyNewApp\obj\Debug\net10.0\refint\MyNewApp.dll
+c:\MyPythonProjects\MyApp\MyNewApp\obj\Debug\net10.0\MyNewApp.pdb
+C:\MyPythonProjects\MyApp\MyNewApp\obj\Debug\net10.0\MyNewApp.genruntimeconfig.cache
+C:\MyPythonProjects\MyApp\MyNewApp\obj\Debug\net10.0\ref\MyNewApp.dll
